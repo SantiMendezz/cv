@@ -59,6 +59,7 @@
     width: 20rem;
     margin-bottom: 1rem;
     border-radius: 10rem;
+    object-fit: cover;
 }
 
 .home-button {
@@ -103,5 +104,6 @@
         width: 10rem;
         margin-bottom: 1rem;
         border-radius: 5rem;
+        object-fit: cover;
     }
 }

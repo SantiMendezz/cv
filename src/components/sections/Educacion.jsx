@@ -5,6 +5,7 @@ import logoIEN from '/img/ien-logo.jpg'
 import logoCodo from '/img/codoAcodo-logo.png'
 import logoArgProg from '/img/argPrograma-logo.png'
 import UNNE from '/img/LogoUnne_solo.png'
+import folca from '/img/folca.png'
 
 export const Educacion = () => {
   return (
@@ -13,10 +14,17 @@ export const Educacion = () => {
         <div className={styles['educacion-item']}>
             <div className={styles['cursos']}>
                 <h3>Universidad Nacional del Nordeste (UNNE)</h3>
-                <p><span>Analista Programador Universitario</span> - (94.44 % de avance)</p>
-                <p><span>Licenciatura en Sistemas de Información</span>- (68.97 % de avance)</p>
+                <p><span>Analista Programador Universitario</span></p>
+                <p><span>Licenciatura en Sistemas de Información</span>- (72.41 % de avance)</p>
             </div>
             <img src={UNNE} className={styles['logo-institucion']} alt='Codo a Codo 4.0'/>
+        </div>
+        <div className={styles['educacion-item']}>
+            <div className={styles['cursos']}>
+                <h3>Folcademy</h3>
+                <p><span>Project Manager en contexto de agilidad</span> (Marzo - Julio 2025)</p>
+            </div>
+            <img src={folca} className={styles['logo-institucion']} alt='Codo a Codo 4.0'/>
         </div>
         <div className={styles['educacion-item']}>
             <div className={styles['cursos']}>

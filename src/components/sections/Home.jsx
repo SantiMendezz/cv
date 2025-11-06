@@ -4,7 +4,7 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { CiMail } from 'react-icons/ci';
 import { BsDownload } from 'react-icons/bs';
 
-import photo from '/img/imagenCV3.jpg';
+import photo from '/img/foto4x4.png';
 
 export const Home = () => {
   const handleClick = () => {

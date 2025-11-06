@@ -6,7 +6,9 @@
     align-items: center;
     justify-content: center;
     padding-bottom: 2rem;
+    width: 100%;
 }
+
 .proyectos-container h2 {
     margin: 2rem 0rem 1rem 0rem;
 }
@@ -14,13 +16,22 @@
 .proyectos-item {
     display: flex;
     flex-direction: row;
-    margin: 1rem;
+    margin: 1rem auto;
     gap: 2rem;
+    width: 80%;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.proyectos-data {
+    flex: 1;
+    min-width: 0;
 }
 
 .proyectos-data h3,p {
     margin-bottom: 1rem;
 }
+
 .proyectos-data span {
     font-weight: 700;
 }
@@ -33,11 +44,12 @@
 
 .imagen-proyecto {
     height: 12rem;
-    width: 20rem;
+    width: 250px;
     object-fit: contain;
-    margin: 0 1rem;
     background-color: white;
     border-radius: 1rem;
+    flex-shrink: 0;
+    background-color: var(--fondo-gris);
 }
 
 .proyectos-icon {
@@ -50,11 +62,23 @@
     transition: all 0.3s ease;
     color: var(--blanco);
 }
+
 .proyectos-icon:hover {
     color: var(--azul-claro);
 }
 
-/* Importante: luego del and -> usar un espacio sino hay error en la sintaxis */
+.home-icon {
+    height: 2.7rem;
+    width: 2.7rem;
+    color: var(--blanco);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.home-icon:hover {
+    color: var(--azul-claro);
+}
+
 @media screen and (max-width:768px) {
     .proyectos-item {
         flex-direction: column;
@@ -63,6 +87,12 @@
         margin: 1rem;
         max-width: 80%;
     }
+
+    .imagen-proyecto {
+        width: 100%;
+        max-width: 250px;
+    }
+    
     .proyectos-desc {
         padding-right: 0.8rem;
     }
